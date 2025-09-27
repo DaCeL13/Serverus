@@ -9,6 +9,21 @@ It focuses on the implementation of cybersecurity techniques, following the reco
 - 🔑 JWT-based authentication (JSON Web Tokens) to control access to protected resources.
 
 - 📦 A modular and maintainable architecture inspired by Clean Architecture / DDD, aligned with FastAPI community conventions.
+  ```
+  # Project structure
+  .
+  └── app
+      ├── api
+      │   └── v1
+      │   └── routes
+      ├── core
+      ├── crud
+      ├── db
+      │   └── models
+      ├── exceptions
+      ├── schemas
+      └── utils
+  ```
 
 ## 📋 Requirements
 
